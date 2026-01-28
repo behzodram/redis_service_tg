@@ -1,0 +1,13 @@
+[Unit]
+Description=analyzer_RSTG Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/behzod/github/redis_service_tg/analyzer_RSTG/app
+ExecStart=/home/ubuntu/behzod/github/redis_service_tg/analyzer_RSTG/venv/bin/python main.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

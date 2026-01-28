@@ -1,0 +1,13 @@
+[Unit]
+Description=user_bot_RSTG_3 Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/behzod/github/redis_service_tg/user_bot_RSTG_3/app
+ExecStart=/home/ubuntu/behzod/github/redis_service_tg/user_bot_RSTG_3/venv/bin/python main.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
