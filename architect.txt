@@ -1,0 +1,55 @@
+├── README.md
+├── RSTG_bot
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── RSTG_bot.service
+│   └── universal_make.bat
+├── analyzer_RSTG
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── analyzer_RSTG.service
+│   └── universal_make.bat
+├── groups.temp
+├── user_bot_RSTG_1
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── user_bot_RSTG_1.service
+│   └── universal_make.bat
+├── user_bot_RSTG_2
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── user_bot_RSTG_2.service
+│   └── universal_make.bat
+├── user_bot_RSTG_3
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── user_bot_RSTG_3.service
+│   └── universal_make.bat
+├── user_bot_RSTG_4
+│   ├── README.md
+│   ├── app
+│   │   └── main.py
+│   ├── requirements.txt
+│   ├── systemd
+│   │   └── user_bot_RSTG_4.service
+│   └── universal_make.bat
+└── windows
+    ├── main_tmp.py
+    ├── makefold.bat
+    ├── run_3py.bat
+    └── universal_make.bat
